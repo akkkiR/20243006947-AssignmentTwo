@@ -1,0 +1,8 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme: light Material 3 with a purple primary colour. -->
+    <style name="Base.Theme._20243006947AssignmentTwo" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/purple</item>
+    </style>
+
+    <style name="Theme._20243006947AssignmentTwo" parent="Base.Theme._20243006947AssignmentTwo" />
+</resources>
