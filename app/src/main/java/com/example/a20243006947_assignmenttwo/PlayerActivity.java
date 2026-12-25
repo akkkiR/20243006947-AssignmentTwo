@@ -10,6 +10,10 @@ import androidx.appcompat.app.AppCompatActivity;
  */
 public class PlayerActivity extends AppCompatActivity {
 
+    /** Intent extra used by GameLogic to pass the player's final score here. */
+    public static final String EXTRA_FINAL_SCORE =
+            "com.example.a20243006947_assignmenttwo.extra.FINAL_SCORE";
+
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
