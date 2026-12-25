@@ -18,6 +18,21 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+
+        <!-- noHistory removes the finished game from the back stack, so Back
+             from PlayerActivity / LeaderboardActivity returns to MainActivity. -->
+        <activity
+            android:name=".GameActivity"
+            android:exported="false"
+            android:noHistory="true" />
+
+        <activity
+            android:name=".PlayerActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".LeaderboardActivity"
+            android:exported="false" />
     </application>
 
 </manifest>
